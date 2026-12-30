@@ -20,9 +20,9 @@ function el(tag, text, className) {
 }
 
 function fields(r) {
-  if (r.kind === 'LLP') return [['Type', 'LLP'], ['Listed', 'Not in an LLPIN'],
-    ['State', 'Not in an LLPIN'], ['Year', 'Not in an LLPIN']];
-  const type = r.type ? r.type + (r.visibility ? ` (${r.visibility.toLowerCase()})` : '') : 'Unknown';
+  if (r.kind === 'LLP') return [['Type', 'LLP'], ['Listed', '—'],
+    ['State', '—'], ['Year', '—']];
+  const type = r.type || 'Unknown';
   return [['Type', type], ['Listed', r.listing || 'Unknown'],
     ['State', r.state || 'Unknown'], ['Year', r.year || 'Unknown']];
 }
