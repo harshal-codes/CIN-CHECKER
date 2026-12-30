@@ -22,7 +22,6 @@ npm test
 - `parser.js`: parsing rules
 - `index.html`, `style.css`, `app.js`: the page
 - `parser.test.js`: tests (`node --test parser.test.js`)
-- `ai-chats/`: unedited AI conversations
 
 ## Limits
 - "Valid" means correctly formed, not that the company exists.
