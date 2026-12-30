@@ -2,7 +2,7 @@
 
 Paste a list of Indian CINs and LLPINs and see what each one means.
 
-Live page: (add public deployment URL)
+Live page: https://harshal-codes.github.io/CIN-CHECKER/
 
 ## Run locally
 
@@ -30,4 +30,3 @@ npm test
 - An unknown state code gives a warning, because the list may be incomplete.
 - An LLPIN does not encode state, year or listing status.
 
-Built with AI assistance as a take-home project. Not a FileSure product.
