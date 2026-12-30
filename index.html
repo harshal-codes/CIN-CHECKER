@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIN and LLPIN checker</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Check a list of CINs and LLPINs</h1>
+  <p class="lead">Paste one number per line to see what each means. Your list stays in your browser.</p>
+
+  <div class="label-row">
+    <label for="input">Company and LLP numbers</label>
+    <span id="count" aria-live="polite">0 lines</span>
+  </div>
+  <textarea id="input" rows="8" spellcheck="false" placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+  <div class="actions">
+    <button id="check" class="primary">Check numbers</button>
+    <button id="sample">Try sample data</button>
+    <button id="clear">Clear</button>
+  </div>
+  <p id="message" role="status"></p>
+
+  <section id="report" hidden>
+    <div class="toolbar">
+      <div id="filters" class="actions"></div>
+      <button id="csv">Download CSV</button>
+    </div>
+    <ol id="results"></ol>
+    <button id="more" hidden>Show more</button>
+  </section>
+
+  <footer>A valid result means the number is correctly formed, not that the company exists. Confirm on the MCA portal.</footer>
+</main>
+
+<script src="parser.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
